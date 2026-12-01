@@ -5,30 +5,37 @@
 </p>
 
 <p align="center">
+  <img src="Smart%20Expense%20Tracker%20Animation.gif" width="650" alt="Smart Expense Tracker Animation" />
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Storage-CSV-orange?style=for-the-badge&logo=files&logoColor=white" />
+  <img src="https://img.shields.io/badge/Storage-CSV-orange?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Interface-CLI-222222?style=for-the-badge&logo=windowsterminal&logoColor=white" />
-  <img src="https://img.shields.io/badge/Status-In%20Development-yellow?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge" />
 </p>
 
 ---
 
 ## ⚡ About The Project
 
-**Smart Expense Tracker** is a Python-based command-line application designed to record, organize, and analyze personal expenses.
+**Smart Expense Tracker** is a Python-based command-line application designed to record, manage, and analyze personal expenses.
 
 It uses CSV file handling to store transaction records, allowing expense data to persist between program executions without requiring a database.
 
-The project was built to apply Core Python concepts to a practical application.
+This project was built to apply Core Python concepts to a practical application.
 
 ## ✨ Features
 
 | Feature | Description |
 |---|---|
 | 💰 Add Expenses | Record date, category, amount, and description |
-| 📋 View Expenses | Display all recorded transactions |
-| 🔍 Search Expenses | Find transactions by category |
-| 📊 Category Summary | Calculate total spending for each category |
+| 📋 View Expenses | Display recorded transactions |
+| 🔍 Search Expenses | Find expenses by category |
+| ✏️ Edit Expenses | Modify existing expense records |
+| 🗑️ Delete Expenses | Remove unwanted transactions |
+| 📊 Category Summary | Calculate spending totals for different categories |
+| 📅 Monthly Reports | View monthly expense summaries |
 
 ## 🛠️ Technologies Used
 
@@ -38,6 +45,8 @@ The project was built to apply Core Python concepts to a practical application.
 
 - **Python** – Application logic and programming.
 - **CSV** – Persistent expense storage.
+- **OS Module** – File existence and file-related operations.
+- **Datetime Module** – Working with dates.
 - **Git & GitHub** – Version control and project management.
 
 ## 📂 Project Structure
@@ -45,11 +54,11 @@ The project was built to apply Core Python concepts to a practical application.
 ```text
 Smart-Expense-Tracker/
 │
-├── menu.py          # Main menu and navigation
-├── expense.py       # Expense management functions
-├── expense.csv      # Expense records
-├── .gitignore       # Git ignored files
-└── README.md        # Project documentation
+├── menu.py
+├── expense.py
+├── expense.csv
+├── .gitignore
+└── README.md
 ```
 
 ## 🚀 Getting Started
@@ -85,21 +94,22 @@ Each transaction contains:
 - Amount
 - Description
 
-Data is saved in `expense.csv`, allowing records to remain available after the application closes.
+Data is stored in `expense.csv`, allowing records to remain available after the application closes.
 
 ## 🔮 Future Improvements
 
-- ✏️ Edit existing expenses
-- 🗑️ Delete transactions
-- 📅 Monthly and yearly expense reports
-- 📈 More detailed spending analytics
-- 🌐 Interactive web interface
+- 📈 Graphical spending visualizations.
+- 💵 Monthly budget limits and alerts.
+- 📤 Exportable financial reports.
+- 🌐 Interactive web interface.
 
 ## 👨‍💻 Author
 
 **Sanket Sambhaw**
 
 [![GitHub](https://img.shields.io/badge/GitHub-SanketSambhawDev-181717?style=for-the-badge&logo=github)](https://github.com/SanketSambhawDev)
+
+[View Smart Expense Tracker Repository](https://github.com/SanketSambhawDev/Smart-Expense-Tracker)
 
 ---
 
